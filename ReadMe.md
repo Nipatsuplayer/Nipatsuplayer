@@ -1,28 +1,163 @@
-# 💫 About Me:
-I'm Discord and website developer from Finland! 
+<!-- ================= HEADER ================= -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=Nipatsu&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Discord%20%26%20Web%20Developer%20from%20Finland&descSize=20&descAlignY=58" alt="header" width="100%"/>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/nipatsuyt) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@nipatsu) 
+<a href="https://github.com/Nipatsuplayer">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=24C6DC&center=true&vCenter=true&width=720&lines=Hi!+I+turn+coffee+into+Discord+bots+%E2%98%95;It+works+on+my+machine+%F0%9F%A4%B7;99+bugs+in+the+code...+take+one+down%2C+127+bugs+%F0%9F%90%9B;Sauna+first%2C+debugging+second+%F0%9F%A7%96;Python+is+my+love+language+%F0%9F%90%8D;I+chase+Hill+Climb+Racing+records+for+fun+%F0%9F%8F%81;Ctrl+Z+is+my+best+friend;Powered+by+salmiakki+and+pure+Finnish+sisu+%F0%9F%87%AB%F0%9F%87%AE" alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Nipatsuplayer&theme=great-gatsby&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Nipatsuplayer&theme=great-gatsby&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nipatsuplayer&theme=great-gatsby&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Nipatsuplayer&theme=dark&no-frame=false&no-bg=false&margin-w=4)
+[![Discord](https://img.shields.io/badge/Say%20hi%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1118159473782050917)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@nipatsu)
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nipatsu)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Nipatsuplayer&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Nipatsu) 
+## 👾 About Me
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```python
+class Nipatsu:
+    location   = "Finland 🇫🇮"
+    role       = ["Discord bot developer", "Website developer"]
+    languages  = ["Python", "JavaScript", "HTML/CSS"]
+    frameworks = ["Django", "discord.py", "WordPress"]
+    infra      = ["Docker", "Cloudflare", "Oracle Cloud"]
+    creative   = ["Blender", "GIMP", "Canva"]
+    fun_fact   = "I self-host my own stuff and love gaming 🎮"
+
+    def currently(self):
+        return "Building things people actually use ⚡"
+```
+
+## 🔭 What I'm Working On
+
+- 🏁 **HCR2 Records Database:** the website for Hill Climb Racing 2 Adventure world records, built with the [HCR2-database-devs](https://github.com/HCR2-database-devs) team
+- 🛹 **HCR Skindex:** one of the most popular Hill Climb Racing 2 Discord bots right now. [Check it out in the Discord App Directory](https://discord.com/application-directory/1178403773375324270)
+- 🐣 **Allu Discord Bot:** my very first coding project, made with Blaze. Everyone starts somewhere!
+
+<div align="center">
+
+<a href="https://github.com/HCR2-database-devs/hcr2-database-website">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HCR2-database-devs&repo=hcr2-database-website&theme=tokyonight&hide_border=true" alt="hcr2-database-website" />
+</a>
+<a href="https://github.com/Nipatsuplayer/allu-discord-bot">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nipatsuplayer&repo=allu-discord-bot&theme=tokyonight&hide_border=true" alt="allu-discord-bot" />
+</a>
+<br/>
+<a href="https://discord.com/application-directory/1178403773375324270">
+  <img src="https://img.shields.io/badge/HCR%20Skindex-Add%20it%20to%20your%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="HCR Skindex" />
+</a>
+
+</div>
+
+## 🤝 Open Source
+
+- 🏁 Maintainer on the [HCR2 database website](https://github.com/HCR2-database-devs/hcr2-database-website)
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+**Languages & Web**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-117AC9?style=for-the-badge&logo=wordpress&logoColor=white)
+
+**Databases & Infrastructure**
+
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+
+**Design & Creative**
+
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+![GIMP](https://img.shields.io/badge/GIMP-657D8B?style=for-the-badge&logo=gimp&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
+**Gaming Platforms**
+
+![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)
+![Epic Games](https://img.shields.io/badge/Epic%20Games-313131?style=for-the-badge&logo=epicgames&logoColor=white)
+![EA](https://img.shields.io/badge/EA-000000?style=for-the-badge&logo=ea&logoColor=white)
+![Ubisoft](https://img.shields.io/badge/Ubisoft-F5F5F5?style=for-the-badge&logo=ubisoft&logoColor=black)
+![PSN](https://img.shields.io/badge/PSN-0070D1?style=for-the-badge&logo=playstation&logoColor=white)
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Nipatsuplayer&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nipatsuplayer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Nipatsuplayer&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nipatsuplayer&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity graph" width="100%" />
+
+</div>
+
+## 🏆 Trophies
+
+<div align="center">
+
+[![trophies](https://github-profile-trophy.vercel.app/?username=Nipatsuplayer&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<!-- Needs the snk GitHub Action, see setup notes below the README -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nipatsuplayer/Nipatsuplayer/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nipatsuplayer/Nipatsuplayer/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Nipatsuplayer/Nipatsuplayer/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+## ✍️ Dev Quote
+
+<div align="center">
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+</div>
+
+## 💖 Support Me
+
+If you like my projects, you can fuel the next one with a coffee ☕
+
+<div align="center">
+
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nipatsu)
+
+<br/>
+
+![Visitors](https://visitcount.itsvg.in/api?id=Nipatsuplayer&icon=0&color=0)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" width="100%"/>
+
+</div>
