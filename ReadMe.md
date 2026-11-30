@@ -1,10 +1,10 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=Nipatsu&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Discord%20%26%20Web%20Developer%20from%20Finland&descSize=20&descAlignY=58" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=Nipatsu&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Discord%20and%20Web%20Developer%20from%20Finland&descSize=20&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://github.com/Nipatsuplayer">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=24C6DC&center=true&vCenter=true&width=720&lines=Hi!+I+turn+coffee+into+Discord+bots+%E2%98%95;It+works+on+my+machine+%F0%9F%A4%B7;99+bugs+in+the+code...+take+one+down%2C+127+bugs+%F0%9F%90%9B;Sauna+first%2C+debugging+second+%F0%9F%A7%96;Python+is+my+love+language+%F0%9F%90%8D;I+chase+Hill+Climb+Racing+records+for+fun+%F0%9F%8F%81;Ctrl+Z+is+my+best+friend;Powered+by+salmiakki+and+pure+Finnish+sisu+%F0%9F%87%AB%F0%9F%87%AE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=24C6DC&center=true&vCenter=true&width=720&lines=Hej!+I+turn+coffee+into+Discord+bots+%E2%98%95;It+works+on+my+machine+%F0%9F%A4%B7;99+bugs+in+the+code...+take+one+down%2C+127+bugs+%F0%9F%90%9B;Sauna+first%2C+debugging+second+%F0%9F%A7%96;Python+is+my+love+language+%F0%9F%90%8D;I+chase+Hill+Climb+Racing+records+for+fun+%F0%9F%8F%81;Ctrl+Z+is+my+best+friend;Powered+by+salmiakki+and+pure+Finnish+sisu+%F0%9F%87%AB%F0%9F%87%AE" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -113,30 +113,34 @@ class Nipatsu:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nipatsuplayer&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity graph" width="100%" />
+<img src="https://ghchart.rshah.org/24c6dc/Nipatsuplayer" alt="Contribution calendar" width="90%" />
 
 </div>
 
-## 🏆 Trophies
+## 🏆 Highlights
 
 <div align="center">
 
-[![trophies](https://github-profile-trophy.vercel.app/?username=Nipatsuplayer&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![HCR Skindex](https://img.shields.io/badge/HCR%20Skindex-One%20of%20the%20most%20popular%20HCR2%20bots-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/application-directory/1178403773375324270)
+<br/>
+[![HCR2 Database](https://img.shields.io/badge/HCR2%20Records%20Database-Website%20maintainer-FF6B35?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/HCR2-database-devs/hcr2-database-website)
+<br/>
+[![Allu Bot](https://img.shields.io/badge/Allu%20Bot-My%20first%20coding%20project-7C3AED?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Nipatsuplayer/allu-discord-bot)
 
 </div>
 
-## 🐍 Contribution Snake
+## 🎲 Random Facts
 
-<div align="center">
+<details>
+<summary><b>Click to reveal the lore 👀</b></summary>
+<br/>
 
-<!-- Needs the snk GitHub Action, see setup notes below the README -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nipatsuplayer/Nipatsuplayer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nipatsuplayer/Nipatsuplayer/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Nipatsuplayer/Nipatsuplayer/output/github-snake-dark.svg" />
-</picture>
+- 🐣 My coding journey started with the Allu Discord bot
+- 🏁 I maintain a whole database of Hill Climb Racing 2 world records, and yes, I'm proud of it
+- 🐛 My code works on the first try about as often as it snows in July
+- ☕ Ko-fi donations are converted directly into new features (and snacks)
 
-</div>
+</details>
 
 ## ✍️ Dev Quote
 
@@ -156,7 +160,7 @@ If you like my projects, you can fuel the next one with a coffee ☕
 
 <br/>
 
-![Visitors](https://visitcount.itsvg.in/api?id=Nipatsuplayer&icon=0&color=0)
+![Profile views](https://komarev.com/ghpvc/?username=Nipatsuplayer&label=PROFILE+VIEWS&color=24c6dc&style=for-the-badge)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" width="100%"/>
 
