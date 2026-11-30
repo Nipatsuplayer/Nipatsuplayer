@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=Nipatsu&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Discord%20and%20Web%20Developer%20from%20Finland&descSize=20&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://github.com/Nipatsuplayer">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=24C6DC&center=true&vCenter=true&width=720&lines=Hej!+I+turn+coffee+into+Discord+bots+%E2%98%95;It+works+on+my+machine+%F0%9F%A4%B7;99+bugs+in+the+code...+take+one+down%2C+127+bugs+%F0%9F%90%9B;Sauna+first%2C+debugging+second+%F0%9F%A7%96;Python+is+my+love+language+%F0%9F%90%8D;I+chase+Hill+Climb+Racing+records+for+fun+%F0%9F%8F%81;Ctrl+Z+is+my+best+friend;Powered+by+salmiakki+and+pure+Finnish+sisu+%F0%9F%87%AB%F0%9F%87%AE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=24C6DC&center=true&vCenter=true&width=720&lines=Hey!+I+turn+coffee+into+Discord+bots+%E2%98%95;It+works+on+my+machine+%F0%9F%A4%B7;99+bugs+in+the+code...+take+one+down%2C+127+bugs+%F0%9F%90%9B;Sauna+first%2C+debugging+second+%F0%9F%A7%96;Python+is+my+love+language+%F0%9F%90%8D;I+chase+Hill+Climb+Racing+records+for+fun+%F0%9F%8F%81;Ctrl+Z+is+my+best+friend;Powered+by+salmiakki+and+pure+Finnish+sisu+%F0%9F%87%AB%F0%9F%87%AE" alt="Typing SVG" />
 </a>
 
 <br/>
